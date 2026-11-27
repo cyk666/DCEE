@@ -1,0 +1,8 @@
+Attacker: 整个攻击事件的发起者或组织者。
+Victim: 整个攻击事件的受害者。
+Purpose: 发动攻击的目的或者宗旨。
+Time: 整个攻击事件的时间。
+Malware: 使用的恶意软件名称。
+Tool: 使用的工具或者技术名。
+Influence: 整个攻击事件造成的影响。
+Discoverer: 攻击事件的发现者或报告者。

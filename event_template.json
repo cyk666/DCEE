@@ -1,0 +1,12 @@
+{
+  "ATTACK": [
+    "Attacker",
+    "Victim",
+    "Purpose",
+    "Time",
+    "Malware",
+    "Tool",
+    "Influence",
+    "Discoverer"
+  ]
+}
